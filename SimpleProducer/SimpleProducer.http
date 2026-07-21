@@ -1,0 +1,8 @@
+@SimpleProducer_HostAddress = http://localhost:5178
+
+POST {{SimpleProducer_HostAddress}}/messages
+Content-Type: application/json
+
+"Hello Kafka!"
+
+###
